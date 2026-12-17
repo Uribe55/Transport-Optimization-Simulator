@@ -137,7 +137,7 @@ Ver [`docs/ARQUITECTURA.md`](docs/ARQUITECTURA.md). En resumen:
 ## Seguridad y configuración
 
 - Esta copia no contiene credenciales: `Datos/Conexion.cs` lee la conexión de variables de entorno y solo se incluye `config/env.example.ps1` con valores ficticios. `config/env.local.ps1` está ignorado por Git.
-- **S-01 (repositorio original):** el historial del proyecto académico original (no incluido en este repositorio) contiene credenciales PostgreSQL locales embebidas en un commit antiguo. Este repositorio independiente no hereda ese historial. Si esa base o contraseña aún existe o se reutilizó, debe rotarse en la instancia correspondiente; ver `PROCEDENCIA_PUBLICACION.md`.
+- **S-01 (repositorio original) — cerrado respecto de la credencial activa:** el historial del proyecto académico original (no incluido en este repositorio) conserva, como antecedente, credenciales PostgreSQL locales embebidas en un commit antiguo. El titular rotó la contraseña del rol local asociado al proyecto original, con lo que la credencial antigua quedó revocada y ese antecedente histórico es inactivo; además cerró las sesiones previas de administración y verificó la conexión con las credenciales nuevas. Este repositorio independiente no hereda ese historial ni contiene credenciales. El historial original no se reescribió; ver `PROCEDENCIA_PUBLICACION.md`.
 
 ## Limitaciones conocidas
 
