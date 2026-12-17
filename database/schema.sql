@@ -1,14 +1,14 @@
 -- =============================================================================
 -- ESQUEMA ORIGINAL RECUPERADO — Sistema de transporte de encomiendas
 --
--- Origen: respaldo PostgreSQL en formato CUSTOM (PGDMP) conservado como
--- `Originales/Backcup_encomiendas.sql`. Pese a la extensión `.sql`, el archivo
+-- Origen: respaldo PostgreSQL en formato CUSTOM (PGDMP) del proyecto original,
+-- conservado fuera de este repositorio. Pese a la extensión `.sql`, ese archivo
 -- es binario y no debe importarse con `psql`.
 --
 -- El esquema se extrajo en modo solo lectura, sin registros ni propietarios:
 --
 --   pg_restore --schema-only --no-owner --no-privileges --no-tablespaces \
---              -f esquema.sql Originales/Backcup_encomiendas.sql
+--              -f esquema.sql <respaldo.pgdmp>
 --
 -- Metadatos del respaldo: base `bd_encomiendas`, PostgreSQL 17.11, 43 entradas
 -- de catálogo. No se extrajeron filas, usuarios, contraseñas ni datos de
