@@ -1,6 +1,6 @@
 # Procedencia y atribución — Transport-Optimization-Simulator
 
-Esta carpeta es una **copia sanitizada e independiente** preparada el 2026-12-15 a partir del proyecto académico original y actualizada el 2026-12-16 para su publicación como repositorio nuevo bajo la cuenta `Uribe55` (`https://github.com/Uribe55/Transport-Optimization-Simulator`). Se le asignó un **historial Git nuevo e independiente** en la rama `main`, sin heredar el historial `.git` original ni credenciales. La publicación remota aún no se ejecutó.
+Esta carpeta es una **copia sanitizada e independiente** preparada el 2026-12-15 a partir del proyecto académico original y actualizada el 2026-12-16 para su publicación como repositorio nuevo bajo la cuenta `Uribe55` (`https://github.com/Uribe55/Transport-Optimization-Simulator`). Se le asignó un **historial Git nuevo e independiente** en la rama `main`, sin heredar el historial `.git` original ni credenciales. El 2026-12-16 se autorizó y ejecutó el primer `git push -u origin main` al repositorio remoto **privado**; la visibilidad pública queda pendiente de autorización expresa del titular.
 
 ## Origen
 
@@ -12,7 +12,7 @@ Esta carpeta es una **copia sanitizada e independiente** preparada el 2026-12-15
 | Rama base | `origin/master` |
 | Commit base | `bf719414ed481a9e76b136fefa20a08c6795c013` |
 | Método de exportación | `git archive integration/portfolio` (solo archivos versionados; sin `.git`, `bin`, `obj`, `packages`, `TestResults`, credenciales ni temporales) |
-| Historial nuevo | Rama `main`, iniciada localmente el 2026-12-16 con identidad `Uribe55 <160688488+Uribe55@users.noreply.github.com>`; sin remoto publicado |
+| Historial nuevo | Rama `main`, iniciada localmente el 2026-12-16 con identidad `Uribe55 <160688488+Uribe55@users.noreply.github.com>`; publicada en el remoto privado `https://github.com/Uribe55/Transport-Optimization-Simulator` el 2026-12-16 (pendiente de autorización para visibilidad pública) |
 
 ## Atribución
 
@@ -55,4 +55,5 @@ El **historial original** del repositorio de origen contiene credenciales Postgr
 - **Pruebas:** **19 superadas y 5 omitidas** sin `PG_REVIEW_TESTS=1`; **24 superadas, 0 fallidas, 0 omitidas** con `PG_REVIEW_TESTS=1` contra la base temporal creada desde cero. La prueba del reporte valida el RDLC embebido y su renderizado real a PDF y Excel: `fecha_clie` aparece como `01/11/2025`, sin hora y en una sola línea.
 - **Ejecución:** el ejecutable compilado inicia como proceso sin errores inmediatos (prueba de arranque en carpeta temporal; proceso detenido al finalizar).
 - **Exportación original:** la copia se reexportó con `git archive` desde `integration/portfolio` @ `382795a` (122 archivos versionados, 0 diferencias frente al commit). El repositorio original se conserva sin cambios posteriores.
+- **Publicación en el remoto privado (2026-12-16):** se ejecutó `git push -u origin main` con autorización expresa del titular. El clon temporal del remoto confirmó `HEAD` y árbol idénticos a los locales, 123 archivos versionados, 6 capturas, documentos clave presentes, ausencia de archivos prohibidos, 2 commits con autor y committer `Uribe55 <160688488+Uribe55@users.noreply.github.com>` y una única raíz `1e92bf4`. La API pública de GitHub devuelve 404 sin autenticación, coherente con repositorio privado; no se cambió la visibilidad.
 - No se añadió licencia: los derechos pertenecen a los autores originales. Cualquier publicación requiere autorización del titular y de los coautores.
